@@ -22,7 +22,7 @@ function Contact() {
 
             <div className="contact-info-item">
               <div className="l">Location</div>
-              <div className="v">Lusaka, Zambia — next to San Carriers, Mungwi Road</div>
+              <div className="v">Lusaka, Zambia — next to Shann Carriers, Mungwi Road</div>
             </div>
             <div className="contact-info-item">
               <div className="l">Email</div>
